@@ -1,0 +1,12 @@
+{
+  "rust-analyzer.linkedProjects": [
+    "1/part-1/Cargo.toml",
+    "1/part-2/Cargo.toml",
+    "2/part-1/Cargo.toml",
+    "2/part-2/Cargo.toml",
+    "3/part-1/Cargo.toml",
+    "3/part-2/Cargo.toml",
+    "4/part-1/Cargo.toml",
+    "4/part-2/Cargo.toml"
+  ]
+}
